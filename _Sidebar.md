@@ -5,3 +5,5 @@ Wiki тестового проекта
         * [Кошано](https://en.wikipedia.org/wiki/Scottish_Fold)
         * [Мурано](https://ru.wikipedia.org/wiki/Nissan_Murano)
 * [Home](https://github.com/ar-maura/test_actions/wiki/Home)
+    * Полезные ссылки
+        * [Кошано](https://en.wikipedia.org/wiki/Scottish_Fold)
